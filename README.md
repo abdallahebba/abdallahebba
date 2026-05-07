@@ -21,7 +21,7 @@
 - Excel
 - SQL
 - Python
-- Pandas & NumPy
+- Pandas & NumPy & matplotlip & seaborn
 - Machine Learning Basics
 
 ---
