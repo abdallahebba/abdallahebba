@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Abdallah Hebba
+# 👋 Hi, I'm Abdallah ebba
 
 💼 Freelance Data Analyst  
 🤖 Currently learning AI & Machine Learning  
